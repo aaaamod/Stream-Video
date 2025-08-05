@@ -1,0 +1,73 @@
+a{
+  text-decoration: none;
+  color: black;
+}
+.thumbnail{
+    width: 100%;
+  } 
+  .aftmain{
+    border-stle: solid;
+    position: relative;
+    margin-bottom: 8px;
+  }
+  .channel-image{
+   width: 35px;
+   border-radius: 20px;
+  }
+  .thir-div{
+    width: 50px;
+    vertical-align: top;
+  }
+  .four-div{
+    width:250px ;
+  }
+  .firpara{
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 22px;
+  }
+  .para2,.para3{
+    color:  rgb(96, 96, 96);
+    font-size: 13px;
+  }
+  .para2{
+    margin-bottom: 5px;
+  }
+  .sec-div{
+   display: grid;
+   grid-template-columns: 50px 1fr; 
+  }
+  .verymain{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 15px;
+    row-gap: 40px;
+    background-clor: rgb(238, 232, 232);
+  }
+  @media (max-width:750px){
+    .verymain{
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media (min-width:751px) and (max-width:999) {
+    .verymain{
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+  @media (min-width:1000px) {
+    .verymain{
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+  }
+  .video-time{
+    bottom: 10px;
+    right: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 3px;
+    border-radius: 2px;
+    position: absolute;
+    background-color: black;
+    color: white;
+  }
